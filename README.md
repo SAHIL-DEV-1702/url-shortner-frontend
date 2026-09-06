@@ -17,6 +17,13 @@ A modern, full-stack URL shortening application that converts long URLs into sho
 - [License](#license)
 
 ---
+## 🌐 Live Demo
+
+🔗 **URL Shortener – Live Application:**  
+[nano-urls.netlify.app ](https://nano-urls.netlify.app/)
+
+> Try the application live and explore the music streaming features.
+
 
 ## ✨ Features
 
@@ -36,19 +43,19 @@ A modern, full-stack URL shortening application that converts long URLs into sho
 
 ### 🏠 Home Page
 
-![Home Page](public/images/HomePage.png)
+![Home Page](public/ScreenShoots/homePage.png)
 
 ### 🔐 Login Page
 
-![Login](ScreenShoots/login.png)
+![Login](public/ScreenShoots/login.png)
 
 ### 📝 Registration Page
 
-![Register](ScreenShoots/register.png)
+![Register](public/ScreenShoots/register.png)
 
 ### 📊 Dashboard
 
-![Dashboard](ScreenShoots/dashboard.png)
+![Dashboard](public/ScreenShoots/dashboard.png)
 
 ---
 
