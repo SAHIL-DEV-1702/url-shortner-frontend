@@ -36,19 +36,19 @@ A modern, full-stack URL shortening application that converts long URLs into sho
 
 ### 🏠 Home Page
 
-![Home Page](URL-Shortner-frontend/ScreenShoots/homePage.png)
+![Home Page](public/images/HomePage.png)
 
 ### 🔐 Login Page
 
-![Login](URL-Shortner-frontend/ScreenShoots/login.png)
+![Login](ScreenShoots/login.png)
 
 ### 📝 Registration Page
 
-![Register](URL-Shortner-frontend/ScreenShoots/register.png)
+![Register](ScreenShoots/register.png)
 
 ### 📊 Dashboard
 
-![Dashboard](URL-Shortner-frontend/ScreenShoots/dashboard.png)
+![Dashboard](ScreenShoots/dashboard.png)
 
 ---
 
